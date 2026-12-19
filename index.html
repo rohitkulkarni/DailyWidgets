@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic page settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Dashboard title -->
+    <title>Daily Dashboard</title>
+
+    <!-- Connect our separate CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Main dashboard container -->
+    <main class="dashboard">
+
+        <!-- Dashboard heading -->
+        <header class="header">
+            <div>
+                <h1>Daily Dashboard</h1>
+                <p>Your daily information at a glance</p>
+            </div>
+
+            <!-- Current date will be added using JavaScript -->
+            <div class="date-box">
+                <span id="currentDate">Loading date...</span>
+            </div>
+        </header>
+
+
+        <!-- WEATHER SECTION -->
+        <section class="card weather-card">
+
+            <div class="section-heading">
+                <h2>🌤 Weather Today</h2>
+
+                <!-- City selection -->
+                <select id="citySelect">
+                    <option value="Mumbai">Mumbai</option>
+                </select>
+            </div>
+
+            <div class="weather-content">
+
+                <!-- Weather icon -->
+                <div class="weather-icon">🌤️</div>
+
+                <div class="temperature">
+                    <h3 id="temperature">--°C</h3>
+                    <p id="weatherDescription">Loading weather...</p>
+                </div>
+
+            </div>
+
+            <!-- Maximum and minimum temperature -->
+            <div class="weather-details">
+                <p>Maximum: <strong id="maxTemp">--°C</strong></p>
+                <p>Minimum: <strong id="minTemp">--°C</strong></p>
+            </div>
+
+        </section>
+
+
+        <!-- CURRENCY SECTION -->
+        <section class="card">
+
+            <div class="section-heading">
+                <h2>💱 Currency Exchange</h2>
+            </div>
+
+            <div class="data-row">
+                <span>🇺🇸 US Dollar (USD)</span>
+                <strong id="usdRate">₹--</strong>
+            </div>
+
+            <div class="data-row">
+                <span>🇪🇺 Euro (EUR)</span>
+                <strong id="eurRate">₹--</strong>
+            </div>
+
+        </section>
+
+
+        <!-- GOLD AND SILVER SECTION -->
+        <section class="card">
+
+            <div class="section-heading">
+                <h2>🪙 Gold & Silver</h2>
+            </div>
+
+            <div class="data-row">
+                <span>Gold (10 grams)</span>
+                <strong id="goldPrice">₹--</strong>
+            </div>
+
+            <div class="data-row">
+                <span>Silver (1 kilogram)</span>
+                <strong id="silverPrice">₹--</strong>
+            </div>
+
+        </section>
+
+
+        <!-- STOCK MARKET SECTION -->
+        <section class="card">
+
+            <div class="section-heading">
+                <h2>📈 Stock Market</h2>
+            </div>
+
+            <div class="data-row">
+                <span>Sensex</span>
+                <strong id="sensex">--</strong>
+                <!-- Sensex percentage movement -->
+<p id="sensexChange">--</p>
+            </div>
+
+            <div class="data-row">
+                <span>Nifty 50</span>
+                <strong id="nifty">--</strong>
+                <!-- Nifty percentage movement -->
+<p id="niftyChange">--</p>
+            </div>
+<p id="marketDate">Market data: --</p>
+        </section>
+
+
+        <!-- Last updated information -->
+        <footer class="footer">
+            <p>Last updated: <span id="lastUpdated">Not updated yet</span></p>
+            <p>Daily Dashboard © 2026</p>
+            
+<!-- =====================================
+     MY STORY / PROJECT ACHIEVEMENT
+     ===================================== -->
+
+<section class="about-project">
+
+    <h2>❤️ A Dream Turned Into Reality</h2>
+
+    <h3>From a Long-Held Dream to Reality</h3>
+
+    <p>
+        Some ideas stay with us for years.
+        This was one of mine.
+    </p>
+
+    <p>
+        Every morning, while reading the newspaper,
+        I used to imagine building my own digital
+        dashboard — a single place where I could
+        access essential daily information, from
+        weather and currency rates to precious
+        metals and stock market updates, all at a glance.
+    </p>
+
+    <p>
+        For nearly 1.5 years, this idea remained
+        on my mind. I knew what I wanted to create,
+        but procrastination kept pushing the project
+        further down the road.
+    </p>
+
+    <p>
+        Today, I finally turned that idea into reality.
+    </p>
+
+    <p>
+        With the help of ChatGPT and my intermediate
+        knowledge of web development, I designed
+        and built this dashboard step by step.
+        Along the way, I explored APIs, worked with
+        data sources, solved technical challenges
+        and learned by doing.
+    </p>
+
+    <p>
+        What makes this achievement special isn't
+        just the website itself. It's the satisfaction
+        of taking an idea that lived in my mind for
+        so long and transforming it into something
+        functional.
+    </p>
+
+    <p>
+        AI played an important role in this journey,
+        but the curiosity, effort, learning and
+        determination to bring this idea to life
+        made it possible.
+    </p>
+
+    <div class="achievement-quote">
+        Today, I'm not just looking at a dashboard.
+        I'm looking at a dream I finally had the
+        courage to build. And that feeling is priceless. ❤️
+    </div>
+
+    <p class="achievement-closing">
+        Proud of this journey. Grateful for AI.
+        Excited for what's next. ❤️
+    </p>
+
+    <p class="creator-signature">
+        — Created with passion by Rohit
+    </p>
+
+</section>
+
+        </footer>
+
+    </main>
+
+    <!-- Connect separate JavaScript files -->
+    <script src="js/config.js"></script>
+    <script src="js/weather.js"></script>
+  
+    <script src="js/metals.js"></script>
+    <script src="js/stocks.js"></script>
+      <script src="js/currency.js"></script>
+    <script src="js/app.js"></script>
+   
+   
+</body>
+</html>
+
+
